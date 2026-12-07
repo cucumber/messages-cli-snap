@@ -1,4 +1,4 @@
-# Generated with JReleaser 1.27.0 at 2026-12-07T22:17:57.366975135Z
+# Generated with JReleaser 1.27.0 at 2026-12-07T23:14:17.435167827Z
 name: cucumber-messages
 title: Cucumber Messages CLI
 version: "0.4.0"
@@ -46,7 +46,7 @@ parts:
   cucumber-messages:
     plugin: dump
     source: https://github.com/cucumber/messages-cli/releases/download/v0.4.0/cucumber-messages-0.4.0.tar.gz
-    source-checksum: sha256/1b6ab23211fd92a7f0da9085b7fc468024085a848e7545efae8a8b0d0e8bf578
+    source-checksum: sha256/54d0f51be442c5d544ba31ad28478428bffb6b6aab163f9f5f7252f1f8c8eb85
     override-build: |
       jlink \
         --add-modules io.cucumber.messages.cli \
