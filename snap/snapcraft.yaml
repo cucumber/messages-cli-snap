@@ -1,7 +1,7 @@
-# Generated with JReleaser 1.26.0 at 2026-09-22T22:47:10.846521988Z
+# Generated with JReleaser 1.27.0 at 2026-12-07T22:17:57.366975135Z
 name: cucumber-messages
 title: Cucumber Messages CLI
-version: "0.3.5"
+version: "0.4.0"
 summary: A commandline interface to work with Cucumber Messages
 description: |
   Cucumber can output test results in newline delimited json format. This
@@ -45,14 +45,15 @@ apps:
 parts:
   cucumber-messages:
     plugin: dump
-    source: https://github.com/cucumber/messages-cli/releases/download/v0.3.5/cucumber-messages-0.3.5.tar.gz
-    source-checksum: sha256/941e896670beb1140c7c9869124da0302452fbbaf738f12b865b7131ba952f29
+    source: https://github.com/cucumber/messages-cli/releases/download/v0.4.0/cucumber-messages-0.4.0.tar.gz
+    source-checksum: sha256/1b6ab23211fd92a7f0da9085b7fc468024085a848e7545efae8a8b0d0e8bf578
     override-build: |
       jlink \
         --add-modules io.cucumber.messages.cli \
         --launcher cucumber-messages=io.cucumber.messages.cli/io.cucumber.messages.cli.CucumberMessagesCli \
         --no-man-pages \
         --no-header-files \
+        --strip-debug \
         --module-path lib \
         --output working-dir
       cp -r working-dir/* $CRAFT_PART_INSTALL
